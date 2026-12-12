@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SAYABAN COFFEE — Твоя атмосфера. Твой кофе</title>
+<meta name="claude:search" content="Демонстрационный сайт кофейни SAYABAN COFFEE на русском языке. На странице можно листать меню по категориям, смотреть галерею, читать о преимуществах и открывать контакты. Оформление в шоколадных, молочных и бежевых тонах, крупные заголовки с засечками, плавные анимации. Другие названия: сайт кофейни, лендинг кофейни, coffee shop website.">
+<meta name="description" content="SAYABAN COFFEE — кофейня с уютной атмосферой: кофе, холодные напитки, чай, десерты и авторские напитки. Меню, галерея и контакты.">
+<meta name="theme-color" content="#140D09">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SAYABAN COFFEE — Твоя атмосфера. Твой кофе">
+<meta property="og:description" content="Кофе, десерты и авторские напитки в уютной атмосфере.">
+<meta property="og:locale" content="ru_RU">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600&display=swap">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"SAYABAN COFFEE","description":"Кофейня: кофе, холодные напитки, чай, десерты и авторские напитки."}</script>
+<style>
+:root{--bg:#F6F0E7;--bg2:#EBDFCE;--cd:#FCF9F4;--tx:#2A1A12;--mu:#7B665A;--ln:rgba(42,26,18,.16);--ac:#8A5A3A;--ink:#140D09;--cho:#2B1A12;--mk:#F4ECE0;--be:#D9C3A5;--e:cubic-bezier(.2,.7,.2,1);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#18110D;--bg2:#211711;--cd:#2A1D16;--tx:#F3E9DB;--mu:#B5A292;--ln:rgba(243,233,219,.16);--ac:#C99A6B}}
+:root[data-theme="dark"]{--bg:#18110D;--bg2:#211711;--cd:#2A1D16;--tx:#F3E9DB;--mu:#B5A292;--ln:rgba(243,233,219,.16);--ac:#C99A6B}
+*,::before,::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.7 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:10}
+a{color:inherit}p{margin:0}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.08;margin:0}
+h2{font-size:clamp(34px,5.4vw,62px)}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin:0 auto}
+.mu{color:var(--mu)}
+.hd{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:background .4s}
+.hd.sc{background:rgba(20,13,9,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;color:var(--mk)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font:600 20px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.24em}
+.logo small{display:block;font:600 9px/1 Manrope,sans-serif;letter-spacing:.6em;margin-top:6px;color:var(--be)}
+.logo svg{width:26px;height:26px;color:var(--be)}
+.lk{display:none;gap:30px}
+.lk a{font-size:15px;text-decoration:none;opacity:.8;position:relative;transition:opacity .3s}
+.lk a::after{content:"";position:absolute;left:0;bottom:-6px;height:1px;width:100%;background:var(--be);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--e)}
+.lk a:hover{opacity:1}.lk a:hover::after{transform:scaleX(1)}
+.bu{width:44px;height:44px;border:0;background:none;cursor:pointer;position:relative;color:inherit}
+.bu i{position:absolute;left:11px;right:11px;height:1.5px;background:currentColor;transition:transform .4s var(--e),top .4s var(--e)}
+.bu i:nth-child(1){top:18px}.bu i:nth-child(2){top:26px}
+.bu.x i:nth-child(1){top:22px;transform:rotate(45deg)}.bu.x i:nth-child(2){top:22px;transform:rotate(-45deg)}
+.mm{position:fixed;inset:0;z-index:40;display:flex;flex-direction:column;justify-content:center;padding:0 32px;background:var(--ink);color:var(--mk);opacity:0;visibility:hidden;transition:opacity .45s,visibility .45s}
+.mm.open{opacity:1;visibility:visible}
+.mm a{font:500 clamp(36px,10vw,54px)/1.3 "Cormorant Garamond",Georgia,serif;text-decoration:none;opacity:0;transform:translateY(22px);transition:opacity .6s var(--e),transform .6s var(--e);transition-delay:calc(var(--i,0)*.06s + .1s)}
+.mm.open a{opacity:1;transform:none}
+@media(min-width:900px){.lk{display:flex}.bu,.mm{display:none}}
+.b{display:inline-flex;align-items:center;justify-content:center;padding:16px 32px;border-radius:999px;font:600 15px/1 Manrope,sans-serif;letter-spacing:.02em;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .35s var(--e),background .35s,box-shadow .35s}
+.b:hover{transform:translateY(-2px)}
+.b1{background:var(--be);color:var(--ink)}.b1:hover{background:var(--mk);box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.b2{border-color:rgba(244,236,224,.45);color:var(--mk)}.b2:hover{background:rgba(244,236,224,.1)}
+.b3{background:var(--tx);color:var(--bg)}.b4{border-color:var(--ln)}.b4:hover{border-color:var(--ac)}
+.bt{display:flex;flex-wrap:wrap;gap:14px}
+.ph{position:relative;overflow:hidden;display:grid;place-items:center;color:var(--c,rgba(244,236,224,.55));background:var(--g,linear-gradient(145deg,#7a4f36,#2b1a12));transition:transform 1s var(--e)}
+.ph svg{width:64%;max-height:80%;filter:drop-shadow(0 18px 24px rgba(0,0,0,.35))}
+.ph::after{content:"";position:absolute;inset:0;background:radial-gradient(110% 70% at 15% 0,rgba(255,236,210,.3),transparent 55%),radial-gradient(90% 90% at 50% 125%,rgba(0,0,0,.4),transparent 60%)}
+.ph.im{background-size:cover;background-position:center}.ph.im::after{display:none}
+.g1{--g:linear-gradient(145deg,#eadbc6,#b99572);--c:rgba(42,26,18,.4)}.g2{--g:linear-gradient(145deg,#4a3022,#1a110c)}.g3{--g:linear-gradient(145deg,#cdb08c,#8f6a4c);--c:rgba(42,26,18,.4)}.g4{--g:linear-gradient(145deg,#f3e8d9,#d7bf9f);--c:rgba(42,26,18,.4)}
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:110px 0 70px;color:var(--mk);background:radial-gradient(70% 60% at 78% 35%,#58361f 0,transparent 62%),linear-gradient(165deg,#2B1A12,#140D09)}
+.hg{display:grid;gap:56px;align-items:center}
+.hl span{display:block;font:500 clamp(44px,10vw,92px)/.95 "Cormorant Garamond",Georgia,serif;letter-spacing:.1em}
+.hl em{display:block;margin-top:14px;font:600 clamp(11px,1.5vw,15px)/1 Manrope,sans-serif;font-style:normal;letter-spacing:.7em;color:var(--be)}
+.hero h1{font-size:clamp(28px,4vw,48px);font-weight:400;margin:36px 0 18px}
+.hero h1 span{display:block;padding-left:1.2em}
+.lead{max-width:440px;opacity:.78;margin-bottom:34px}
+.arch{width:min(400px,86%);aspect-ratio:3/4;margin:0 auto;border-radius:999px 999px 28px 28px;outline:1px solid rgba(217,195,165,.4);outline-offset:14px;box-shadow:0 40px 90px rgba(0,0,0,.55);animation:fl 9s ease-in-out infinite}
+.arch svg{width:78%}
+@keyframes fl{50%{transform:translateY(-12px)}}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.hero .in{animation-duration:1.2s}
+@media(min-width:900px){.hg{grid-template-columns:1.15fr .85fr}}
+.sec{padding:clamp(72px,11vw,150px) 0}.alt{background:var(--bg2)}
+.sh{text-align:center;max-width:620px;margin:0 auto 48px}.sh p{margin-top:14px}
+.ab{display:grid;gap:56px;align-items:center}
+.ap{position:relative;padding-bottom:16%}
+.ap .ph:first-child{width:78%;aspect-ratio:4/5;border-radius:220px 220px 6px 6px}
+.ap .ph+.ph{position:absolute;right:0;bottom:0;width:46%;aspect-ratio:1;border-radius:6px;border:6px solid var(--bg)}
+.at h2{margin-bottom:24px}.at p+p{margin-top:16px}
+.qt{font:italic 500 clamp(22px,2.6vw,30px)/1.3 "Cormorant Garamond",Georgia,serif;margin:30px 0;padding-left:20px;border-left:2px solid var(--ac)}
+.ln{color:var(--ac);font-weight:600;text-underline-offset:6px}
+@media(min-width:900px){.ab{grid-template-columns:1fr 1fr;gap:96px}}
+.tabs{display:flex;gap:10px;overflow-x:auto;padding:4px 20px 12px;margin:0 -20px 32px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;font:600 15px/1 Manrope,sans-serif;padding:14px 24px;border-radius:999px;border:1px solid var(--ln);background:none;color:var(--tx);cursor:pointer;transition:background .35s,color .35s,border-color .35s}
+.tabs button:hover{border-color:var(--ac)}
+.tabs button[aria-selected=true]{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+@media(min-width:900px){.tabs{justify-content:center;margin:0 0 44px;padding:4px 0 12px}}
+.mg{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.mc{background:var(--cd);border-radius:14px;overflow:hidden;border:1px solid var(--ln);animation:up .7s var(--e) backwards;animation-delay:var(--d)}
+.mc .ph{aspect-ratio:5/4}.mc:hover .ph{transform:scale(1.06)}
+.mb{padding:18px 20px 20px}.mr{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.mr h3{font-size:27px}.pr{font-weight:600;white-space:nowrap}
+.mb p{color:var(--mu);font-size:14px;margin:4px 0 12px}
+.mb small{display:block;font-size:12px;color:var(--ac)}
+.gg{display:grid;grid-template-columns:repeat(2,1fr);grid-auto-rows:clamp(150px,40vw,240px);gap:12px}
+.gt{position:relative;margin:0;border-radius:4px;overflow:hidden}
+.gt .ph{position:absolute;inset:0}.gt:hover .ph{transform:scale(1.08)}
+.gt figcaption{position:absolute;inset:auto 0 0;z-index:2;padding:48px 18px 16px;color:var(--mk);font:500 24px/1.1 "Cormorant Garamond",Georgia,serif;background:linear-gradient(transparent,rgba(20,13,9,.78));transform:translateY(40%);opacity:0;transition:transform .6s var(--e),opacity .6s}
+.gt:hover figcaption{transform:none;opacity:1}
+@media(hover:none){.gt figcaption{transform:none;opacity:1}}
+.ga{grid-column:span 2;grid-row:span 2}.gd{grid-column:span 2}
+@media(min-width:900px){.gg{grid-template-columns:repeat(4,1fr)}.gf{grid-column:span 3}}
+.dk{background:var(--ink);color:var(--mk)}
+.dk .sh p{opacity:.7}
+.wg{display:grid;gap:36px}
+.wc{border-top:1px solid rgba(217,195,165,.35);padding-top:26px}
+.wc h3{font-size:34px;margin-bottom:12px}.wc p{opacity:.72}
+@media(min-width:800px){.wg{grid-template-columns:repeat(3,1fr);gap:48px}}
+.cg{display:grid;gap:44px}
+.ci dl{margin:28px 0}.ci dl>div{padding:16px 0;border-bottom:1px solid var(--ln)}
+.ci dt{font-size:13px;color:var(--mu);margin-bottom:2px}
+.ci dd{margin:0;font-size:19px}.ci dd a{text-decoration:none;border-bottom:1px solid var(--ln)}
+.hr{display:flex;gap:18px}.hr span{min-width:70px;color:var(--mu)}
+.sm{font-size:13px;margin-top:20px}
+.map{position:relative;display:block;min-height:340px;border-radius:200px 200px 6px 6px;overflow:hidden;box-shadow:0 30px 70px rgba(42,26,18,.22)}
+.map svg{position:absolute;inset:0;width:100%;height:100%;transition:transform 1.2s var(--e)}.map:hover svg{transform:scale(1.05)}
+.pin{position:absolute;left:50%;top:48%;width:30px;height:30px;margin:-30px 0 0 -15px;background:var(--cho);border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 10px 20px rgba(0,0,0,.3)}
+.pin::after{content:"";position:absolute;inset:9px;border-radius:50%;background:var(--be)}
+.map b{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);white-space:nowrap;background:var(--ink);color:var(--mk);padding:13px 24px;border-radius:999px;font:600 14px/1 Manrope,sans-serif}
+@media(min-width:900px){.cg{grid-template-columns:1fr 1fr;gap:96px;align-items:center}.map{min-height:520px}}
+.ft{background:var(--ink);color:var(--mk);padding:72px 0 28px}
+.fg{display:grid;gap:36px}
+.fg p,.fg a{color:rgba(244,236,224,.72);font-size:15px}.fg a.logo{color:var(--mk);font-size:20px}
+.fg h4{font:600 20px/1 "Cormorant Garamond",Georgia,serif;margin:0 0 14px;color:var(--be)}
+.fn{display:flex;flex-direction:column;gap:8px}
+.fn a,.so a{text-decoration:none;transition:color .3s}.fn a:hover,.so a:hover{color:var(--be)}
+.so{display:flex;gap:10px;flex-wrap:wrap}.so a{padding:10px 18px;border:1px solid rgba(244,236,224,.25);border-radius:999px}
+.cp{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:48px;padding-top:22px;border-top:1px solid rgba(244,236,224,.14);font-size:13px;color:rgba(244,236,224,.5)}
+.cp a{color:inherit}
+@media(min-width:800px){.fg{grid-template-columns:1.4fr 1fr 1.2fr 1fr}}
+.js .rv:not(.in){opacity:0}
+.rv.in{animation:up 1s var(--e) backwards;animation-delay:var(--d,0s)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="s-bean" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="6.2" ry="10" transform="rotate(-32 12 12)" fill="currentColor"/><path d="M7.5 4.5C13 8 9.5 14 16.5 19.5" fill="none" stroke="#140D09" stroke-width="1.5" stroke-linecap="round"/></symbol>
+<symbol id="s-cup" viewBox="0 0 100 100"><circle cx="42" cy="50" r="40" fill="currentColor" opacity=".25"/><path d="M72 42h12a8 8 0 0 1 0 16H72" fill="none" stroke="#F4ECE0" stroke-width="5"/><circle cx="42" cy="50" r="33" fill="#F4ECE0"/><circle cx="42" cy="50" r="27" fill="#5B3623"/><path d="M42 68c-14-9-17-18-10-23 5-3 9 0 10 5 1-5 5-8 10-5 7 5 4 14-10 23z" fill="#F0DFC9"/></symbol>
+<symbol id="s-glass" viewBox="0 0 100 100"><path d="M62 2 54 48" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M24 18h52l-6 72a5 5 0 0 1-5 5H35a5 5 0 0 1-5-5z" fill="#F4ECE0" opacity=".28"/><path d="M28 54h44l-2 36a5 5 0 0 1-5 5H35a5 5 0 0 1-5-5z" fill="#6B4129"/><path d="M26 34h48l-2 20H28z" fill="#EAD7BC"/><rect x="36" y="26" width="13" height="13" rx="3" fill="#fff" opacity=".6" transform="rotate(12 42 32)"/><rect x="52" y="40" width="12" height="12" rx="3" fill="#fff" opacity=".5" transform="rotate(-10 58 46)"/></symbol>
+<symbol id="s-tea" viewBox="0 0 100 100"><path d="M38 8c-6 8 6 12 0 22M52 6c-6 9 6 13 0 24M66 8c-6 8 6 12 0 22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M14 42h64v14a30 30 0 0 1-30 30h-4a30 30 0 0 1-30-30z" fill="#F4ECE0"/><path d="M78 48h6a9 9 0 0 1 0 18h-8" fill="none" stroke="#F4ECE0" stroke-width="5"/><ellipse cx="46" cy="44" rx="32" ry="5" fill="#B7793C"/><ellipse cx="46" cy="92" rx="38" ry="4" fill="currentColor" opacity=".3"/></symbol>
+<symbol id="s-cake" viewBox="0 0 100 100"><path d="M12 40h76v12H12z" fill="#6B4129"/><path d="M12 52h76v12H12z" fill="#F0DFC9"/><path d="M12 64h76v12H12z" fill="#6B4129"/><path d="M12 76h76v10H12z" fill="#F0DFC9"/><rect x="10" y="36" width="80" height="9" rx="4.5" fill="#F4ECE0"/><circle cx="26" cy="46" r="4" fill="#F4ECE0"/><circle cx="52" cy="48" r="5" fill="#F4ECE0"/><circle cx="76" cy="46" r="4" fill="#F4ECE0"/><circle cx="50" cy="28" r="8" fill="#9E2A3A"/><path d="M50 20c1-6 5-9 10-10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><ellipse cx="50" cy="92" rx="42" ry="3.5" fill="currentColor" opacity=".3"/></symbol>
+<symbol id="s-sig" viewBox="0 0 100 100"><path d="M22 14h56c0 26-10 40-28 40S22 40 22 14z" fill="#F4ECE0" opacity=".3"/><path d="M26 28h48c-1 18-9 26-24 26s-23-8-24-26z" fill="#B9794A"/><path d="M24 20h52c0 5-.5 8-1.5 11H25.5c-1-3-1.5-6-1.5-11z" fill="#F0DFC9"/><path d="M50 54v30M34 88h32" stroke="currentColor" stroke-width="4" stroke-linecap="round" opacity=".7"/><path d="M64 4l2.5 6 6 2.5-6 2.5L64 21l-2.5-6-6-2.5 6-2.5z" fill="currentColor"/></symbol>
+</svg>
+
+<header class="hd"><div class="w nav">
+<a class="logo" href="#home" aria-label="SAYABAN COFFEE — на главную"><svg aria-hidden="true"><use href="#s-bean"/></svg><span>SAYABAN<small>COFFEE</small></span></a>
+<nav class="lk" aria-label="Основная навигация"><a href="#about">О нас</a><a href="#menu">Меню</a><a href="#gallery">Галерея</a><a href="#why">Преимущества</a><a href="#contacts">Контакты</a></nav>
+<button class="bu" aria-label="Открыть меню" aria-expanded="false" aria-controls="mm"><i></i><i></i></button>
+</div></header>
+<nav class="mm" id="mm" aria-label="Мобильное меню"></nav>
+
+<main>
+<section id="home" class="hero"><div class="w hg">
+<div>
+<div class="hl rv"><span>SAYABAN</span><em>COFFEE</em></div>
+<h1 class="rv">Твоя атмосфера.<span>Твой кофе.</span></h1>
+<p class="lead rv">Место, где хочется остаться чуть дольше: аромат свежего кофе, мягкий свет и спокойная музыка.</p>
+<div class="bt rv"><a class="b b1" href="#menu">Посмотреть меню</a><a class="b b2" href="#contacts">Найти нас</a></div>
+</div>
+<div class="ha"><div class="ph arch" data-art="cup" role="img" aria-label="Фотография кофейни (заглушка)"></div></div>
+</div></section>
+
+<section id="about" class="sec"><div class="w ab">
+<div class="ap rv"><div class="ph g1" data-art="cup" role="img" aria-label="Интерьер кофейни (заглушка)"></div><div class="ph g2" data-art="cake" role="img" aria-label="Десерт (заглушка)"></div></div>
+<div class="at">
+<!-- Демонстрационный текст: замените на историю вашей кофейни -->
+<h2 class="rv">Кофе, который создаёт настроение</h2>
+<p class="rv">SAYABAN COFFEE — современная кофейня для тех, кто ценит вкус, тишину и хорошие встречи. Мы создаём пространство, где утро начинается мягче, а вечер длится дольше.</p>
+<p class="rv">Здесь с вниманием относятся к каждой чашке — от выбора зёрен до подачи. Приходите поработать, встретиться с друзьями или просто побыть наедине с любимым напитком.</p>
+<p class="qt rv">«Хороший кофе — это маленькая пауза, которую вы дарите себе».</p>
+<a class="ln rv" href="#menu">Смотреть меню</a>
+</div>
+</div></section>
+
+<section id="menu" class="sec alt"><div class="w">
+<header class="sh rv"><h2>Выберите своё настроение</h2><p class="mu">Пять категорий напитков и десертов. Все цены демонстрационные.</p></header>
+<div class="tabs rv" role="tablist" aria-label="Категории меню"></div>
+<div class="mg" id="mg" role="tabpanel"></div>
+</div></section>
+
+<section id="gallery" class="sec"><div class="w">
+<header class="sh rv"><h2>Атмосфера в кадре</h2><p class="mu">Демонстрационные кадры. Замените их фотографиями вашей кофейни.</p></header>
+<div class="gg" id="gg"></div>
+</div></section>
+
+<section id="why" class="sec dk"><div class="w">
+<header class="sh rv"><h2>Почему к нам возвращаются</h2></header>
+<div class="wg">
+<article class="wc rv"><h3>Качественный кофе</h3><p>Тщательно подобранные зёрна, выверенные рецепты и аккуратная подача в каждой чашке.</p></article>
+<article class="wc rv"><h3>Уютная атмосфера</h3><p>Тёплый свет, мягкая мебель и спокойный ритм: здесь легко выдохнуть и остаться подольше.</p></article>
+<article class="wc rv"><h3>Внимание к деталям</h3><p>От рисунка на пенке до посуды и музыки: мелочи складываются в ваше хорошее настроение.</p></article>
+</div>
+</div></section>
+
+<section id="contacts" class="sec alt"><div class="w cg">
+<div class="ci">
+<h2 class="rv">Найти нас</h2>
+<dl class="rv">
+<div><dt>Адрес</dt><dd data-t="address"></dd></div>
+<div><dt>Instagram</dt><dd><a data-l="ig" data-t="ig"></a></dd></div>
+<div><dt>WhatsApp</dt><dd><a data-l="wa" data-t="wa"></a></dd></div>
+<div><dt>График работы</dt><dd id="hrs"></dd></div>
+</dl>
+<div class="bt rv"><a class="b b3" data-l="wa">Написать в WhatsApp</a><a class="b b4" data-l="ig">Открыть Instagram</a></div>
+<p class="mu sm rv">Демонстрационные данные. Замените их в блоке C в конце файла.</p>
+</div>
+<a class="map rv" data-l="map" aria-label="Открыть карту в новой вкладке">
+<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#E4D3BB"/><path d="M-10 270C100 230 200 290 410 250" stroke="#C9B28F" stroke-width="22" fill="none" opacity=".5"/><g fill="none" stroke="#F8F1E6" stroke-linecap="round"><path d="M-10 90C120 70 220 140 410 100" stroke-width="14"/><path d="M80-10 130 310" stroke-width="12"/><path d="M-10 220 410 200" stroke-width="10"/><path d="M300-10 260 310" stroke-width="8"/></g></svg>
+<i class="pin"></i><b>Построить маршрут</b>
+</a>
+</div></section>
+</main>
+
+<footer class="ft"><div class="w fg">
+<div><a class="logo" href="#home" aria-label="SAYABAN COFFEE — наверх"><svg aria-hidden="true"><use href="#s-bean"/></svg><span>SAYABAN<small>COFFEE</small></span></a><p style="margin-top:16px">Твоя атмосфера. Твой кофе.</p></div>
+<div><h4>Навигация</h4><nav class="fn" aria-label="Навигация в подвале"></nav></div>
+<div><h4>Контакты</h4><p data-t="address"></p><p><a data-l="wa" data-t="wa"></a></p></div>
+<div><h4>Мы в сети</h4><div class="so"><a data-l="ig">Instagram</a><a data-l="wa">WhatsApp</a></div></div>
+</div>
+<div class="w cp"><span>© <span id="y"></span> SAYABAN COFFEE. Демонстрационный сайт</span><a href="#home">Наверх</a></div>
+</footer>
+
+<script>
+/* ===== ДАННЫЕ: меняйте только здесь ===== */
+const C={
+ address:"Адрес кофейни появится здесь",
+ ig:"@your_instagram",
+ wa:"+0 000 000 00 00",
+ waText:"Здравствуйте! Хочу узнать подробнее.",
+ hours:[["Пн–Пт","08:00–22:00"],["Сб–Вс","09:00–23:00"]],
+ mapQuery:"кофейня",
+ cur:"₽"
+};
+/* Меню: [название, описание, цена, значок(cup|glass|tea|cake|sig), необязательно: ссылка на фото] */
+const M={
+"Кофе":[["Эспрессо","Насыщенный и плотный",120,"cup"],["Американо","Мягкий, на каждый день",140,"cup"],["Капучино","Шёлковая молочная пена",190,"cup"],["Флэт уайт","Двойной эспрессо и молоко",210,"cup"]],
+"Холодные напитки":[["Айс латте","Эспрессо, молоко и лёд",230,"glass"],["Колд брю","Долгая холодная экстракция",240,"glass"],["Цитрусовый лимонад","Свежие цитрусы и мята",210,"glass"],["Бамбл","Кофе и апельсиновый сок",250,"glass"]],
+"Чай":[["Чёрный классический","Крепкий и бодрящий",150,"tea"],["Зелёный жасмин","Лёгкий цветочный аромат",160,"tea"],["Облепиховый","Тёплый, с мёдом",190,"tea"],["Матча латте","Нежный, с молоком",230,"tea"]],
+"Десерты":[["Чизкейк","Нежный и сливочный",260,"cake"],["Круассан","Хрустящий, на масле",170,"cake"],["Брауни","Шоколадный, с орехами",200,"cake"],["Тирамису","Классический рецепт",280,"cake"]],
+"Авторские напитки":[["Сая латте","Карамель и морская соль",280,"sig"],["Ночной мокко","Шоколад и специи",290,"sig"],["Кокосовый раф","Сливки и ваниль",270,"sig"],["Кофейный тоник","Эспрессо и тоник",260,"sig"]]
+};
+/* Галерея: [подпись, значок, размер(ga|gd|gf|""), необязательно: ссылка на фото] */
+const GL=[["Утренний эспрессо","cup","ga"],["Свет и тепло","tea",""],["Ручной латте-арт","cup",""],["Десерт дня","cake","gd"],["Холодная классика","glass",""],["Авторская подача","sig","gf"]];
+/* Свои фото: добавьте ссылку в массивы выше или атрибут data-img="photo.jpg" любому блоку .ph */
+/* ======================================= */
+
+const $=s=>document.querySelector(s),RM=matchMedia("(prefers-reduced-motion:reduce)").matches,
+art=r=>r.querySelectorAll(".ph").forEach(e=>{if(e.dataset.img){e.style.backgroundImage='url("'+e.dataset.img+'")';e.classList.add("im")}else e.innerHTML='<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#s-'+e.dataset.art+'"/></svg>'}),
+L={ig:"https://www.instagram.com/"+C.ig.replace("@","")+"/",wa:"https://wa.me/"+C.wa.replace(/\D/g,"")+"?text="+encodeURIComponent(C.waText),map:"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(C.mapQuery)};
+
+document.querySelectorAll("[data-t]").forEach(e=>e.textContent=C[e.dataset.t]);
+document.querySelectorAll("[data-l]").forEach(a=>{a.href=L[a.dataset.l];a.target="_blank";a.rel="noopener"});
+$("#hrs").innerHTML=C.hours.map(h=>'<div class="hr"><span>'+h[0]+'</span><b>'+h[1]+'</b></div>').join("");
+$("#y").textContent=new Date().getFullYear();
+
+const lk=$(".lk").innerHTML;
+document.querySelectorAll(".mm,.fn").forEach(n=>n.innerHTML=lk);
+document.querySelectorAll(".mm a").forEach((a,i)=>a.style.setProperty("--i",i));
+
+$("#gg").innerHTML=GL.map((g,i)=>'<figure class="gt rv '+g[2]+'"><div class="ph g'+i%5+'" data-art="'+g[1]+'"'+(g[3]?' data-img="'+g[3]+'"':'')+' role="img" aria-label="'+g[0]+' (заглушка)"></div><figcaption>'+g[0]+'</figcaption></figure>').join("");
+art(document);
+
+const cats=Object.keys(M),T=$(".tabs"),G=$("#mg");
+T.innerHTML=cats.map((c,i)=>'<button role="tab" data-i="'+i+'">'+c+'</button>').join("");
+const show=i=>{G.innerHTML=M[cats[i]].map((m,k)=>'<article class="mc" style="--d:'+k*70+'ms"><div class="ph g'+(i+k)%5+'" data-art="'+m[3]+'"'+(m[4]?' data-img="'+m[4]+'"':'')+' role="img" aria-label="'+m[0]+' (заглушка)"></div><div class="mb"><div class="mr"><h3>'+m[0]+'</h3><span class="pr">'+m[2]+' '+C.cur+'</span></div><p>'+m[1]+'</p><small>Демонстрационные цены</small></div></article>').join("");art(G);[...T.children].forEach((b,j)=>b.setAttribute("aria-selected",j==i))};
+T.onclick=e=>{const b=e.target.closest("button");if(b)show(+b.dataset.i)};
+show(0);
+
+const R=[...document.querySelectorAll(".rv")];
+R.forEach(e=>e.style.setProperty("--d",[...e.parentNode.children].filter(c=>c.classList.contains("rv")).indexOf(e)*.09+"s"));
+if("IntersectionObserver"in window&&!RM){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12,rootMargin:"0px 0px -6% 0px"});R.forEach(e=>io.observe(e))}else R.forEach(e=>e.classList.add("in"));
+
+const hd=$(".hd"),ha=$(".ha"),mm=$(".mm"),bu=$(".bu"),
+sc=()=>{const y=scrollY;hd.classList.toggle("sc",y>30);if(!RM&&y<900)ha.style.transform="translate3d(0,"+y*.07+"px,0)"},
+setM=o=>{mm.classList.toggle("open",o);bu.classList.toggle("x",o);bu.setAttribute("aria-expanded",o);bu.setAttribute("aria-label",o?"Закрыть меню":"Открыть меню");document.body.style.overflow=o?"hidden":""};
+addEventListener("scroll",sc,{passive:true});sc();
+bu.onclick=()=>setM(!mm.classList.contains("open"));
+addEventListener("keydown",e=>{if(e.key==="Escape")setM(false)});
+addEventListener("resize",()=>{if(innerWidth>=900)setM(false)});
+document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const t=$(a.getAttribute("href"));if(!t)return;e.preventDefault();setM(false);t.scrollIntoView({behavior:RM?"auto":"smooth"})});
+</script>
+</body>
+</html>
